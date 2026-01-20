@@ -1,0 +1,134 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 15px;
+  background-color: #ffffff;
+}
+
+.logo {
+  color: #d32f2f;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.main-container {
+  display: flex;
+  gap: 30px;
+  min-height: 250px;
+}
+
+/* Slots Sidebar */
+.slots-sidebar {
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.slot-item {
+  border: 1.5px solid #3f51b5;
+  padding: 5px;
+  text-align: center;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.slot-item:hover {
+  background-color: #f0f3ff;
+}
+
+.slot-time {
+  display: block;
+  color: #3f51b5;
+  font-weight: bold;
+  font-size: 0.8em;
+}
+
+.slot-status {
+  display: block;
+  color: #4caf50;
+  font-size: 0.9em;
+  margin-top: 4px;
+}
+
+/* Form and Success Popups */
+.form-area {
+  flex-grow: 1;
+  position: relative;
+}
+
+.popup-box {
+  border: 1px solid #e0e0e0;
+  padding: 25px;
+  border-radius: 8px;
+  width: 320px;
+  background: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.input-group {
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+#confirm-booking-btn {
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100px;
+}
+
+/* Scheduled Meetings */
+.scheduled-section {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.section-title {
+  font-weight: normal;
+  margin-bottom: 30px;
+}
+
+.meeting-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+  justify-content: center;
+}
+
+.meeting-card {
+  border: 1px solid #ddd;
+  padding: 20px;
+  width: 250px;
+  text-align: left;
+  background: #fdfdfd;
+  border-radius: 4px;
+}
+
+.cancel-btn {
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  margin-top: 15px;
+  border-radius: 4px;
+  cursor: pointer;
+}

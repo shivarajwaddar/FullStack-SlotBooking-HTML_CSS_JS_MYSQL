@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meeting Management</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1 class="logo">SHARPENER</h1>
+    </header>
+
+    <main class="main-container">
+      <div class="slots-sidebar" id="slots-container"></div>
+
+      <div class="form-area">
+        <div id="booking-form" class="popup-box" style="display: none">
+          <div class="input-group">
+            <label>Name:</label>
+            <input type="text" id="username" placeholder="Enter name" />
+          </div>
+          <div class="input-group">
+            <label>Email:</label>
+            <input type="email" id="useremail" placeholder="Enter email" />
+          </div>
+          <button id="confirm-booking-btn">Book</button>
+        </div>
+
+        <div
+          id="success-message"
+          class="popup-box success"
+          style="display: none"
+        ></div>
+      </div>
+    </main>
+
+    <section class="scheduled-section">
+      <h2 class="section-title">Scheduled meetings</h2>
+      <div class="meeting-grid" id="meeting-grid"></div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="index.js"></script>
+  </body>
+</html>

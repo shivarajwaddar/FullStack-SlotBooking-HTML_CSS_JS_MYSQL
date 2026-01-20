@@ -1,0 +1,7 @@
+nmpm init -y
+npm i
+npm i express
+npm nodemon
+npm i mysql2
+npm i requelize
+npm i cors
